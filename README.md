@@ -1,138 +1,75 @@
-<div align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Raghunathareddy GR — AI/ML & MLOps Engineer" />
-  <br /><br />
-  <a href="https://raghunath-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://www.mlopsde.me"><img src="https://img.shields.io/badge/MLOps.dev-mlopsde.me-0B1120?style=for-the-badge&logo=go&logoColor=22D3EE" alt="mlopsde.me" /></a>
-  <a href="https://www.linkedin.com/in/raghunathareddy-gr-30a964341/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="mailto:raghunathareddygr94@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B1120?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
-</div>
+## Hi, I'm Raghunathareddy GR
+
+AI/ML and MLOps engineer based in Bengaluru, India (B.Tech AI/ML at REVA University). I focus on the infrastructure around machine learning models—feature pipelines, Kubernetes serving, observability, and edge deployment.
+
+Currently building [mlopsde.me](https://www.mlopsde.me), an open-source edge MLOps control plane and static Go daemon for signed delta model updates and offline rollback.
 
 ---
 
-### 01 / Engineering Focus
+### Tech Stack
 
-I build production ML systems end to end—covering data lineage, feature stores, low-latency inference services, Kubernetes autoscaling, observability, and edge model deployment.
+**Languages**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
 
-| Domain | Architecture & Tooling |
-| :--- | :--- |
-| **Edge MLOps & OTA** | Static `<8 MB` Go edge agent, Ed25519-signed `bsdiff4` delta OTA, `<300ms` rollback, Python SDK & control plane ([`mlopsde.me`](https://www.mlopsde.me)) |
-| **Cloud-Native Inference** | FastAPI + PyTorch microservices, non-root Docker, Kubernetes HPA/PDB/NetworkPolicy, Prometheus, Grafana & Locust load testing |
-| **Data & Feature Platforms** | Point-in-time feature engineering with PySpark & Feast, DVC + S3 lineage, Evidently AI drift checks & MLflow model registries |
-| **Reinforcement Learning & AI** | From-scratch PPO / SAC / TD3 benchmarks in PyTorch & MuJoCo, domain randomization, and schema-validated LLM tooling |
+**ML, Data & Frameworks**  
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Feast](https://img.shields.io/badge/Feast-007FFF?style=flat-square)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
----
-
-### 02 / Flagship Systems
-
-<table>
-<tr>
-<td width="50%" valign="top">
-<h4>01 · <a href="https://github.com/Raghunath2604/Raghunath2604-mlops-dev">mlopsde.me — Edge MLOps Platform</a></h4>
-<p><a href="https://www.mlopsde.me">Live Platform ↗</a> · <a href="https://pypi.org/project/mlops-dev/">PyPI <code>mlops-dev</code> ↗</a></p>
-<p>Compile-once, deploy-anywhere edge AI control plane &amp; static <code>&lt;8 MB</code> Go daemon with Ed25519 + <code>bsdiff4</code> delta OTA, on-device drift detection, and <code>&lt;300ms</code> offline rollback.</p>
-<sub>Go · Python · FastAPI · PostgreSQL · ONNX / TensorRT · Docker</sub>
-</td>
-<td width="50%" valign="top">
-<h4>02 · <a href="https://github.com/Raghunath2604/BLUESTOCK">Bluestock — Quantitative Fund Analytics</a></h4>
-<p><a href="https://bluestock-analytics.vercel.app/">Live App ↗</a></p>
-<p>Mutual fund predictive analytics and portfolio optimization platform featuring walk-forward validation, SLSQP / Risk Parity optimization, and Monte Carlo stress simulations.</p>
-<sub>Python · FastAPI · TypeScript · React · Three.js · Streamlit</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4>03 · <a href="https://github.com/Raghunath2604/cv-inference-k8s">CV Inference Service on Kubernetes</a></h4>
-<p><a href="https://github.com/Raghunath2604/cv-inference-k8s">Repository ↗</a></p>
-<p>Production computer-vision serving stack with PyTorch ShapeCNN, FastAPI <code>/predict</code> &amp; <code>/metrics</code>, Kubernetes HPA/PDB/NetworkPolicy, Prometheus/Grafana, and Locust + Java load tests.</p>
-<sub>PyTorch · FastAPI · Kubernetes · Docker · Prometheus · Grafana</sub>
-</td>
-<td width="50%" valign="top">
-<h4>04 · <a href="https://github.com/Raghunath2604/review_pilot">ReviewPilot — LLM Code Review Platform</a></h4>
-<p><a href="https://reviewpilot-gamma-indol.vercel.app/">Live App ↗</a></p>
-<p>Automated code review system with schema-validated LLM findings, IDOR-protected feedback workflows, and precision tracking across accepted vs. false-positive suggestions.</p>
-<sub>TypeScript · React · Node.js · PostgreSQL · Docker · CI/CD</sub>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4>05 · <a href="https://github.com/Raghunath2604/ppo-vs-sac">PPO vs SAC vs TD3 — Control Study</a></h4>
-<p><a href="https://ppo-vs-sac.vercel.app">Interactive Study ↗</a></p>
-<p>From-scratch continuous-control RL implementations and multi-seed comparison harness quantifying sample efficiency, stability, and compute cost across MuJoCo tasks.</p>
-<sub>PyTorch · Gymnasium · MuJoCo · Python · Docker</sub>
-</td>
-<td width="50%" valign="top">
-<h4>06 · <a href="https://github.com/Raghunath2604/txn-feature-pipeline">Transaction Anomaly Feature Pipeline</a></h4>
-<p><a href="https://github.com/Raghunath2604/txn-feature-pipeline">Repository ↗</a></p>
-<p>Data-centric transactional feature pipeline combining PySpark processing, Feast offline/online stores to eliminate training-serving skew, Redis serving, and DVC + AWS S3 versioning.</p>
-<sub>PySpark · Feast · DVC · Redis · AWS S3 · SQL</sub>
-</td>
-</tr>
-</table>
+**Infrastructure & Cloud**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
 ---
 
-### 03 / Research & Applied Systems
+### Featured Projects
 
-<table>
-<tr>
-<td width="55%" valign="top">
-<h4><a href="https://github.com/Raghunath2604/Sim-to-Real_Robustness">Sim-to-Real Robustness via Domain Randomization</a></h4>
-<p><a href="https://sim-to-real-robustness-plum.vercel.app/">Project Site ↗</a> · <a href="https://raghunath2604.github.io/Sim-to-Real_Robustness/">Docs ↗</a></p>
-<p>Controlled empirical study evaluating PPO policy degradation under physical dynamics shifts and domain-randomized training in MuJoCo.</p>
-<br />
-<h4><a href="https://github.com/Raghunath2604/Proximal-Policy-Optimization-PPO-">PPO From Scratch — Ablations &amp; Diagnostics</a></h4>
-<p>Modular PPO implementation isolating observation normalization, advantage scaling, and value-loss clipping effects across continuous-control seeds.</p>
-</td>
-<td width="45%" align="center" valign="middle">
-<img src="https://raw.githubusercontent.com/Raghunath2604/Proximal-Policy-Optimization-PPO-/main/assets/halfcheetah_demo.gif" width="100%" alt="PPO HalfCheetah continuous-control policy rollout" />
-<sub>HalfCheetah continuous-control policy rollout</sub>
-</td>
-</tr>
-</table>
+| Project | What it does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **[mlopsde.me](https://github.com/Raghunath2604/Raghunath2604-mlops-dev)** | Edge MLOps runtime & Flask control plane with a `<8 MB` static Go agent, Ed25519 + `bsdiff4` delta OTA updates, and local drift-triggered slot rollback. | Go, Python, Flask, SQLite, PostgreSQL | [Repo](https://github.com/Raghunath2604/Raghunath2604-mlops-dev) · [Live](https://www.mlopsde.me) · [PyPI](https://pypi.org/project/mlops-dev/) |
+| **[Bluestock](https://github.com/Raghunath2604/BLUESTOCK)** | Indian mutual fund analytics platform with walk-forward model evaluation, SLSQP/Risk Parity portfolio optimization, and Monte Carlo stress testing. | Python, FastAPI, React, TypeScript, Streamlit | [Repo](https://github.com/Raghunath2604/BLUESTOCK) · [Live](https://bluestock-analytics.vercel.app/) |
+| **[cv-inference-k8s](https://github.com/Raghunath2604/cv-inference-k8s)** | Containerized PyTorch ShapeCNN inference service with Kubernetes HPA/PDB/NetworkPolicy manifests, Prometheus/Grafana telemetry, and Locust + Java load tests. | Python, PyTorch, FastAPI, Kubernetes, Prometheus | [Repo](https://github.com/Raghunath2604/cv-inference-k8s) |
+| **[ReviewPilot](https://github.com/Raghunath2604/review_pilot)** | Automated PR/diff code reviewer enforcing Zod-validated LLM output schemas with developer acceptance/false-positive precision tracking. | TypeScript, React, Node.js, PostgreSQL, Docker | [Repo](https://github.com/Raghunath2604/review_pilot) · [Live](https://reviewpilot-gamma-indol.vercel.app/) |
 
-<details>
-<summary><strong>Additional Systems &amp; Applied Engineering Index</strong></summary>
-
-| Project | Summary | Stack |
-| :--- | :--- | :--- |
-| [Ticket Classification MLOps](https://github.com/Raghunath2604/ticket-classification-mlops) | DistilBERT classification API with MLflow Registry, Evidently drift detection & EC2 CI/CD | Python · Transformers · MLflow · Evidently |
-| [Fog-IDS Smart City](https://github.com/Raghunath2604/RIO_PROJECT-SMART_CITY-) ([Live ↗](https://rio-project-smart-city.vercel.app/)) | Resource-aware multi-class intrusion detection for fog/IoT nodes | Python · FastAPI · Docker · Vercel |
-| [N100 Financial Intelligence](https://github.com/Raghunath2604/N100-Financial-Intelligence-Platform) | Quantitative ratio engine, peer screening, clustering & NLP reporting for Nifty 100 equities | Python · SQL · NLP · FastAPI |
-| [MLOps Commander](https://github.com/Raghunath2604/MLops-Commander) | End-to-end churn lifecycle with Airflow orchestration, MLflow, SHAP & shadow deployment | Airflow · MLflow · FastAPI · SHAP |
-| [AS³ Space Mission AI](https://github.com/Raghunath2604/isro1) | Autonomous synthetic space mission telemetry anomaly detection & multi-agent orchestration | Python · RAG · Kubernetes · Docker |
-| [DPI Engine v4.0](https://github.com/Raghunath2604/PSI) | Zero-dependency C++17 deep packet inspection & flow-blocking engine | C++17 · CMake · PCAP |
-| [HirePilot AI](https://github.com/Raghunath2604/hirepilot) ([Live ↗](https://hirepilot-two.vercel.app)) | Resume-grounded recruiter brief & live AI voice interview prep platform | Next.js · TypeScript · Supabase |
-| [Geospatial Measurement API](https://github.com/Raghunath2604/geospatial-measurement-api) ([Live ↗](https://geospatial-measurement-api-xi.vercel.app/)) | Survey file ingestion, CRS projection & polygon geometry service | FastAPI · Shapely · pyproj · Docker |
-| [GTA6 Viral Clipper](https://github.com/Raghunath2604/GTA6_CLIPPER) | Multimodal highlight detection, Whisper captioning & 9:16 vertical clip pipeline | Python · Whisper · FFmpeg · Docker |
-| [Fraud Detection ECS](https://github.com/Raghunath2604/fraud-detection-docker-ecs) | Containerized FastAPI fraud-scoring microservice deployed to AWS ECS | Python · FastAPI · Docker · AWS ECS |
-| [Weather MLOps](https://github.com/Raghunath2604/RAG_mlops) | Live Open-Meteo inference, SQLite prediction logs, Evidently drift & retraining loop | FastAPI · MLflow · Evidently · Grafana |
-| [Churn + Retention Agent](https://github.com/Raghunath2604/churn-mlops-project) | Churn classification service paired with tool-using retention agent & CI | Python · MLflow · DVC · Docker |
-| [Prism — Stellar Soroban](https://github.com/Raghunath2604/prism-rll-) | Rust smart-contract exploration for tokenized real-world liabilities | Rust · Soroban · Stellar |
-
-</details>
+**More engineering & RL research:**
+- **[ppo-vs-sac](https://github.com/Raghunath2604/ppo-vs-sac)** — From-scratch PPO, SAC, and TD3 implementations comparing sample efficiency and compute cost across MuJoCo tasks ([Live](https://ppo-vs-sac.vercel.app))
+- **[txn-feature-pipeline](https://github.com/Raghunath2604/txn-feature-pipeline)** — Point-in-time PySpark feature pipeline with Feast offline/online stores, DVC lineage, and Isolation Forest anomaly scoring
+- **[Sim-to-Real Robustness](https://github.com/Raghunath2604/Sim-to-Real_Robustness)** — Domain randomization experiments quantifying PPO policy degradation under physics perturbations ([Live](https://sim-to-real-robustness-plum.vercel.app/))
+- **[ticket-classification-mlops](https://github.com/Raghunath2604/ticket-classification-mlops)** — DistilBERT support ticket classifier with MLflow registry promotion, Evidently drift checks, and EC2 CI/CD
 
 ---
 
-### 04 / Core Stack
+### GitHub Activity
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,go,ts,js,cpp,rust,pytorch,sklearn&theme=dark" alt="Languages and ML" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=fastapi,docker,kubernetes,aws,linux,postgres,redis,react,nextjs&theme=dark" alt="Infrastructure and Web" />
-  <br /><br />
-  <sub>MLflow · Feast · DVC · Airflow · Prometheus · Grafana · Evidently · Hugging Face · Gymnasium · MuJoCo · ONNX Runtime · GitHub Actions</sub>
-</div>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Raghunath2604&show_icons=true&hide_rank=true&hide_border=true&theme=github_dark" alt="Raghunath2604 GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghunath2604&layout=compact&hide=html,css&hide_border=true&theme=github_dark" alt="Raghunath2604 top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Raghunath2604&theme=github-dark-blue&hide_border=true" alt="Raghunath2604 GitHub streak" />
+</p>
 
 ---
 
-### 05 / GitHub Activity
+### Connect
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Raghunath2604&show_icons=true&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=22D3EE&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghunath2604&layout=compact&hide_border=true&langs_count=8&bg_color=0B1120&title_color=38BDF8&text_color=E2E8F0" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <br />
-  <sub>Bengaluru, India · B.Tech AI/ML @ REVA University · Open to AI/ML, MLOps &amp; Systems Engineering Roles</sub>
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghunathareddy-gr-30a964341/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://raghunath-portfolio-beta.vercel.app/)
+[![MLOps.dev](https://img.shields.io/badge/mlopsde.me-0F172A?style=flat-square&logo=go&logoColor=white)](https://www.mlopsde.me)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:raghunathareddygr94@gmail.com)

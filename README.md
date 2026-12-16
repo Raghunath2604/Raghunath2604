@@ -1,10 +1,10 @@
 <div align="center">
   <img src="./assets/banner.svg" width="100%" alt="Raghunathareddy GR — AI/ML & MLOps Engineer" />
   <br /><br />
-  <a href="https://raghunath-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-raghunath--portfolio-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
-  <a href="https://www.mlopsde.me"><img src="https://img.shields.io/badge/Building-mlopsde.me-0B1120?style=for-the-badge&logo=go&logoColor=22D3EE" alt="mlopsde.me" /></a>
+  <a href="https://raghunath-portfolio-beta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Live-0B1120?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio" /></a>
+  <a href="https://www.mlopsde.me"><img src="https://img.shields.io/badge/MLOps.dev-mlopsde.me-0B1120?style=for-the-badge&logo=go&logoColor=22D3EE" alt="mlopsde.me" /></a>
   <a href="https://www.linkedin.com/in/raghunathareddy-gr-30a964341/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0B1120?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
-  <a href="mailto:raghunathareddygr94@gmail.com"><img src="https://img.shields.io/badge/Email-raghunathareddygr94-0B1120?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
+  <a href="mailto:raghunathareddygr94@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0B1120?style=for-the-badge&logo=gmail&logoColor=34D399" alt="Email" /></a>
 </div>
 
 ---

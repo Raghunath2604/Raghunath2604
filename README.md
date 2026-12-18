@@ -4,6 +4,14 @@ AI/ML and MLOps engineer based in Bengaluru, India (B.Tech AI/ML at REVA Univers
 
 Currently building [mlopsde.me](https://www.mlopsde.me), an open-source edge MLOps control plane and static Go daemon for signed delta model updates and offline rollback.
 
+<p align="left">
+  <a href="https://raghunath-portfolio-beta.vercel.app">
+    <img src="./assets/orbital-preview.webp" width="100%" alt="Interactive Three.js &amp; GLSL portfolio preview — raghunath-portfolio-beta.vercel.app" />
+  </a>
+</p>
+
+Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — Three.js helical showcase, zero-gravity drift toggle, editorial portrait study, and domain-warped GLSL closing shader.
+
 ---
 
 ### Tech Stack

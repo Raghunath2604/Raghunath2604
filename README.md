@@ -6,11 +6,11 @@ Currently building [mlopsde.me](https://www.mlopsde.me), an open-source edge MLO
 
 <p align="left">
   <a href="https://raghunath-portfolio-beta.vercel.app">
-    <img src="./assets/orbital-preview.webp" width="100%" alt="Interactive Three.js &amp; GLSL portfolio preview — raghunath-portfolio-beta.vercel.app" />
+    <img src="./assets/orbital-preview.webp" width="100%" alt="Interactive 3D spatial portfolio with floating avatar and live project plates — raghunath-portfolio-beta.vercel.app" />
   </a>
 </p>
 
-Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — Three.js helical showcase, zero-gravity drift toggle, editorial portrait study, and domain-warped GLSL closing shader.
+Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — floating 3D avatar room (morphing to white clay in About & Contact), 5 orbiting live websites, zero-gravity drift toggle, and ambient synth audio.
 
 ---
 

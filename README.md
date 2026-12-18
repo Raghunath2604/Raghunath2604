@@ -10,7 +10,7 @@ Currently building [mlopsde.me](https://www.mlopsde.me), an open-source edge MLO
   </a>
 </p>
 
-Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — floating 3D avatar room with orbital halos and `STUDIO / NOIR` lighting modes, drag-to-orbit real live websites, zero-gravity toggle, 118 BPM audio-reactive synth beat, and embedded Spotify player.
+Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — `All The Stars` cosmic starfield & `STUDIO / NOIR` lighting modes, volumetric likeness centerpiece handed off on scroll to an articulated **3D Mini-Raghunath Guide**, all 8 live apps & K8s pipelines, 8 verified credentials, 98 BPM reactive synth beat, and embedded Spotify player.
 
 ---
 

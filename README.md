@@ -1,40 +1,42 @@
 ## Hi, I'm Raghunathareddy GR
 
-AI/ML and MLOps engineer based in Bengaluru, India (B.Tech AI/ML at REVA University). I focus on the infrastructure around machine learning models—feature pipelines, Kubernetes serving, observability, and edge deployment.
+Machine Learning & Data Analytics Engineer based in Bengaluru, India (B.Tech AI/ML at REVA University, Expected 2027, CGPA 8.2/10). I build production recommender systems, leakage-free financial analytics, offline-first Go edge MLOps runtimes, and PyTorch RL robustness pipelines.
 
-Currently building [mlopsde.me](https://www.mlopsde.me), an open-source edge MLOps control plane and static Go daemon for signed delta model updates and offline rollback.
+Currently Vice President of **AIMI × AERO**, delivering [Bluestock Analytics](https://bluestock-analytics.vercel.app/) (Jun–Dec 2026 Data Analytics Internship) and building [mlopsde.me](https://www.mlopsde.me), an open-source edge MLOps control plane and static `7.4 MB` Go daemon.
 
 <p align="left">
   <a href="https://raghunath-portfolio-beta.vercel.app">
-    <img src="./assets/orbital-preview.webp" width="100%" alt="Interactive 3D spatial portfolio with floating avatar and live project plates — raghunath-portfolio-beta.vercel.app" />
+    <img src="./assets/orbital-preview.webp" width="100%" alt="Interactive 3D scroll-choreographed portfolio with floating avatar and live project plates — raghunath-portfolio-beta.vercel.app" />
   </a>
 </p>
 
-Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — `6g-studio` bright architectural grid & `LIGHT / DARK` modes, 5 orbiting live websites, clean Swiss hairline systems index (`8` systems, experience, credentials), white-clay study, and direct *All The Stars* playback.
+Explore the live 5-act interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — scroll-reactive perspective tunnel (`LIGHT / DARK`), 6 orbiting live websites & dashboards, case studies, full 10-system archive, sculpted white-clay companion, direct *All The Stars* playback, and the interactive **[Cascade RecSys Console](https://raghunath-portfolio-beta.vercel.app/cascade)**.
 
 ---
 
 ### Tech Stack
 
-**Languages**  
+**Languages & Web**  
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
 
-**ML, Data & Frameworks**  
+**ML, RecSys & Experimentation**  
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square)
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Feast](https://img.shields.io/badge/Feast-007FFF?style=flat-square)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**Infrastructure & Cloud**  
+**MLOps, Data Stores & Cloud**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
@@ -46,20 +48,22 @@ Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.
 
 ---
 
-### Featured Projects
+### Featured Systems
 
-| Project | What it does | Stack | Links |
+| Project | What it delivers | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[mlopsde.me](https://github.com/Raghunath2604/Raghunath2604-mlops-dev)** | Edge MLOps runtime & Flask control plane with a `<8 MB` static Go agent, Ed25519 + `bsdiff4` delta OTA updates, and local drift-triggered slot rollback. | Go, Python, Flask, SQLite, PostgreSQL | [Repo](https://github.com/Raghunath2604/Raghunath2604-mlops-dev) · [Live](https://www.mlopsde.me) · [PyPI](https://pypi.org/project/mlops-dev/) |
-| **[Bluestock](https://github.com/Raghunath2604/BLUESTOCK)** | Indian mutual fund analytics platform with walk-forward model evaluation, SLSQP/Risk Parity portfolio optimization, and Monte Carlo stress testing. | Python, FastAPI, React, TypeScript, Streamlit | [Repo](https://github.com/Raghunath2604/BLUESTOCK) · [Live](https://bluestock-analytics.vercel.app/) |
-| **[cv-inference-k8s](https://github.com/Raghunath2604/cv-inference-k8s)** | Containerized PyTorch ShapeCNN inference service with Kubernetes HPA/PDB/NetworkPolicy manifests, Prometheus/Grafana telemetry, and Locust + Java load tests. | Python, PyTorch, FastAPI, Kubernetes, Prometheus | [Repo](https://github.com/Raghunath2604/cv-inference-k8s) |
-| **[ReviewPilot](https://github.com/Raghunath2604/review_pilot)** | Automated PR/diff code reviewer enforcing Zod-validated LLM output schemas with developer acceptance/false-positive precision tracking. | TypeScript, React, Node.js, PostgreSQL, Docker | [Repo](https://github.com/Raghunath2604/review_pilot) · [Live](https://reviewpilot-gamma-indol.vercel.app/) |
+| **[Cascade RecSys](https://raghunath-portfolio-beta.vercel.app/cascade)** | Two-stage Qdrant + LightGBM recommendation engine with hierarchical Beta-Bernoulli Thompson Sampling on `1.70M` RetailRocket events (`+79%` NDCG@10, `+89.5%` simulated CTR vs pop, `3.3 ms` p50 uncached). | Python, LightGBM, Qdrant, Redis, FastAPI | [Interactive Console](https://raghunath-portfolio-beta.vercel.app/cascade) · *Private repo* |
+| **[Bluestock Analytics](https://github.com/Raghunath2604/BLUESTOCK)** | Data Analytics Intern platform (Jun–Dec 2026) validating `654,683` daily AMFI NAVs behind an 11-rule SQLite WAL firewall with embargoed walk-forward CV (`0.629–0.680` holdout AUC) and SLSQP/Risk Parity stress testing. | Python, FastAPI, React, Three.js, MLflow | [Repo](https://github.com/Raghunath2604/BLUESTOCK) · [Live](https://bluestock-analytics.vercel.app/) |
+| **[mlopsde.me](https://github.com/Raghunath2604/Raghunath2604-mlops-dev)** | Offline-first edge MLOps runtime & 41-endpoint control plane with a `7.4 MB` static Go agent (ONNX/TFLite/TensorRT), `<2 ms` on-device KL drift scoring, and `95.7%` smaller `bsdiff` delta OTA updates. | Go, Python SDK, SQLite WAL, PostgreSQL, Redis | [Repo](https://github.com/Raghunath2604/Raghunath2604-mlops-dev) · [Live](https://www.mlopsde.me) · [PyPI](https://pypi.org/project/mlops-dev/) |
+| **[Sim-to-Real Robustness](https://github.com/Raghunath2604/Sim-to-Real_Robustness)** | Multi-seed PPO domain randomization study (`20` models, `25` perturbed physics/delay regimes) lifting retention `53% → 73%`, worst-case return `3.3×`, and 2-step delay return `990 vs 10` (`44` tests). | PyTorch, PPO, MuJoCo, Gymnasium | [Repo](https://github.com/Raghunath2604/Sim-to-Real_Robustness) · [Live](https://sim-to-real-robustness-plum.vercel.app/) |
 
-**More engineering & RL research:**
-- **[ppo-vs-sac](https://github.com/Raghunath2604/ppo-vs-sac)** — From-scratch PPO, SAC, and TD3 implementations comparing sample efficiency and compute cost across MuJoCo tasks ([Live](https://ppo-vs-sac.vercel.app))
-- **[txn-feature-pipeline](https://github.com/Raghunath2604/txn-feature-pipeline)** — Point-in-time PySpark feature pipeline with Feast offline/online stores, DVC lineage, and Isolation Forest anomaly scoring
-- **[Sim-to-Real Robustness](https://github.com/Raghunath2604/Sim-to-Real_Robustness)** — Domain randomization experiments quantifying PPO policy degradation under physics perturbations ([Live](https://sim-to-real-robustness-plum.vercel.app/))
-- **[ticket-classification-mlops](https://github.com/Raghunath2604/ticket-classification-mlops)** — DistilBERT support ticket classifier with MLflow registry promotion, Evidently drift checks, and EC2 CI/CD
+**More engineering, open-source & research:**
+- **career-ops (PR #5404)** — Merged single-pass prompt isolation & Bash schema recovery across `1,400+` batch files
+- **[ReviewPilot](https://github.com/Raghunath2604/review_pilot)** — Zod-validated automated PR reviewer with `87.9%` Vitest coverage and `44` passing backend tests ([Live](https://reviewpilot-gamma-indol.vercel.app/))
+- **[ppo-vs-sac](https://github.com/Raghunath2604/ppo-vs-sac)** — From-scratch PyTorch PPO/SAC/TD3 compute vs sample benchmark (`59/59` tests, [Live](https://ppo-vs-sac.vercel.app))
+- **[cv-inference-k8s](https://github.com/Raghunath2604/cv-inference-k8s)** — Kubernetes HPA PyTorch ShapeCNN serving (`3.3 s → 150 ms` thread-pool offload, Prometheus/Grafana)
+- **[txn-feature-pipeline](https://github.com/Raghunath2604/txn-feature-pipeline)** — Point-in-time PySpark + Feast feature store with byte-verified DVC lineage (`0.911` ROC-AUC)
+- **[ticket-classification-mlops](https://github.com/Raghunath2604/ticket-classification-mlops)** — DistilBERT CI/CD with MLflow gates, Evidently drift alerts, and ~`4 GB` slimmer CPU Docker on AWS EC2
 
 ---
 
@@ -79,5 +83,6 @@ Explore the live interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raghunathareddy-gr-30a964341/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=flat-square&logo=vercel&logoColor=white)](https://raghunath-portfolio-beta.vercel.app/)
+[![Cascade Console](https://img.shields.io/badge/Cascade_Console-2563EB?style=flat-square)](https://raghunath-portfolio-beta.vercel.app/cascade)
 [![MLOps.dev](https://img.shields.io/badge/mlopsde.me-0F172A?style=flat-square&logo=go&logoColor=white)](https://www.mlopsde.me)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:raghunathareddygr94@gmail.com)

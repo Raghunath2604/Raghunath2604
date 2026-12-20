@@ -10,7 +10,7 @@ Currently Vice President of **AIMI × AERO**, delivering [Bluestock Analytics](h
   </a>
 </p>
 
-Explore the live 5-act interactive 3D portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — scroll-reactive perspective tunnel (`LIGHT / DARK`), 6 orbiting live websites & dashboards, case studies, full 10-system archive, sculpted white-clay companion, direct *All The Stars* playback, and the interactive **[Cascade RecSys Console](https://raghunath-portfolio-beta.vercel.app/cascade)**.
+Explore the portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — scroll to spin through a 360° free-falling vortex of all 10 projects inside a fisheye lens (`LIGHT / DARK`), see the white-clay `ABOUT` view, read four project writeups, play *All The Stars*, or open the **[Cascade RecSys demo](https://raghunath-portfolio-beta.vercel.app/cascade)**.
 
 ---
 

@@ -10,7 +10,7 @@ Currently Vice President of **AIMI × AERO**, delivering [Bluestock Analytics](h
   </a>
 </p>
 
-Explore the portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — scroll to spin through a 360° free-falling vortex of all 10 projects inside a fisheye lens (`LIGHT / DARK`), see the white-clay `ABOUT` view, read four project writeups, play *All The Stars*, or open the **[Cascade RecSys demo](https://raghunath-portfolio-beta.vercel.app/cascade)**.
+Explore the portfolio at **[raghunath-portfolio-beta.vercel.app](https://raghunath-portfolio-beta.vercel.app)** — scroll or drag through an 8-angle photorealistic freefall vortex of all 10 projects inside a fisheye lens (`LIGHT / DARK`, `ZERO GRAVITY`, `⌘K` palette), inspect the spotlighted porcelain `ABOUT` view, read four case studies with shareable `?project=` links, grab the resume PDF, play *All The Stars*, or open the **[Cascade RecSys demo](https://raghunath-portfolio-beta.vercel.app/cascade)**.
 
 ---
 
